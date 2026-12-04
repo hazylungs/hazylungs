@@ -1,8 +1,8 @@
 𝙸𝚏 𝚘𝚗𝚕𝚢 𝚖𝚎𝚗 𝚠𝚎𝚛𝚎 𝚛𝚎𝚊𝚕...
 
 <img width="250" height="250" alt="upscalemedia-transformed" src="https://github.com/user-attachments/assets/5a232abd-27d0-44b8-82f2-e5c7212db2ab" />
-<img width="250" height="250" alt="upscalemedia-transformed (2)" src="https://github.com/user-attachments/assets/b724cd26-008c-45a3-a3c7-575a86bb6fad" />
 <img width="250" height="250" alt="upscalemedia-transformed (1)" src="https://github.com/user-attachments/assets/a1386739-7701-4ded-a487-7b49fab48887" />
+<img width="250" height="250" alt="upscalemedia-transformed (2)" src="https://github.com/user-attachments/assets/b724cd26-008c-45a3-a3c7-575a86bb6fad" />
 
 ***
 
@@ -22,7 +22,7 @@
 
 ⟢  𝙸 𝚊𝚕𝚜𝚘 𝚑𝚊𝚟𝚎 𝚊 𝚖𝚎𝚊𝚗 𝚜𝚎𝚗𝚜𝚎 𝚘𝚏 𝚑𝚞𝚖𝚘𝚛, 𝚠𝚑𝚒𝚌𝚑 𝚌𝚊𝚗 𝚊𝚗𝚍 𝚟𝚎𝚛𝚢 𝚠𝚎𝚕𝚕 𝚖𝚒𝚐𝚑𝚝 𝚛𝚎𝚜𝚞𝚕𝚝 𝚒𝚗 𝚖𝚎 𝚑𝚞𝚛𝚝𝚒𝚗𝚐 𝚢𝚘𝚞𝚛 𝚏𝚎𝚎𝚕𝚒𝚗𝚐𝚜. 𝙸𝚏 𝚢𝚘𝚞 𝚊𝚛𝚎 𝚘𝚗 𝚝𝚑𝚎 𝚖𝚘𝚛𝚎 𝚜𝚎𝚗𝚜𝚒𝚝𝚒𝚟𝚎 𝚜𝚒𝚍𝚎, 𝙸'𝚍 𝚜𝚞𝚐𝚐𝚎𝚜𝚝 𝚝𝚑𝚊𝚝 𝚢𝚘𝚞 𝚍𝚘 𝚗𝚘𝚝 𝚏𝚘𝚕𝚕𝚘𝚠.
 
-⟢  𝙸 𝚏𝚛𝚎𝚚𝚞𝚎𝚗𝚝𝚕𝚢 𝚐𝚎𝚝 𝚜𝚎𝚟𝚎𝚛𝚎 𝚖𝚘𝚘𝚍 𝚜𝚠𝚒𝚗𝚐𝚜, 𝚜𝚘 𝙸 𝚊𝚖 𝚗𝚘𝚝 𝚊 𝚟𝚎𝚛𝚢 𝚌𝚘𝚗𝚜𝚒𝚜𝚝𝚎𝚗𝚝 𝚙𝚎𝚛𝚜𝚘𝚗. 𝙸𝚏 𝚊𝚗𝚢 𝚘𝚏 𝚝𝚑𝚊𝚝 𝚋𝚘𝚝𝚑𝚎𝚛𝚜 𝚢𝚘𝚞, 𝙸 𝚠𝚘𝚞𝚕𝚍 𝚜𝚞𝚐𝚐𝚎𝚜𝚝 𝚝𝚑𝚊𝚝 𝚢𝚘𝚞 𝚍𝚘 𝚗𝚘𝚝 𝚏𝚘𝚕𝚕𝚘𝚠.
+⟢  𝙸 𝚏𝚛𝚎𝚚𝚞𝚎𝚗𝚝𝚕𝚢 𝚐𝚎𝚝 𝚜𝚎𝚟𝚎𝚛𝚎 𝚖𝚘𝚘𝚍 𝚜𝚠𝚒𝚗𝚐𝚜, 𝚜𝚘 𝙸 𝚊𝚖 𝚗𝚘𝚝 𝚊 𝚟𝚎𝚛𝚢 𝚌𝚘𝚗𝚜𝚒𝚜𝚝𝚎𝚗𝚝 𝚙𝚎𝚛𝚜𝚘𝚗. 𝙸𝚏 𝚊𝚗𝚢 𝚘𝚏 𝚝𝚑𝚊𝚝 𝚋𝚘𝚝𝚑𝚎𝚛𝚜 𝚢𝚘𝚞, 𝙸'𝚍 𝚜𝚞𝚐𝚐𝚎𝚜𝚝 𝚝𝚑𝚊𝚝 𝚢𝚘𝚞 𝚍𝚘 𝚗𝚘𝚝 𝚏𝚘𝚕𝚕𝚘𝚠.
 
 **𝙳𝙽𝙸...**
 
